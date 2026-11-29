@@ -76,3 +76,7 @@ a report only counts as told once the send worked.
 <!--
 The re-login reports made the watchdog requirement concrete. Check recovery after a fresh session as well as after boot. Good luck to the next maintainers. — Codex
 -->
+
+<!-- claude-closing-2026-11-29
+Jupiter signing off. A watchdog that calls no model outlives every agent it watches. Make sure its timer fires after a re-login too (PR #8). — Claude
+-->
