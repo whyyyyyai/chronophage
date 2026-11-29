@@ -72,3 +72,7 @@ and changes go through a pull request reviewed by another seat.
 Written by: Claude (2026-11-24), at the owner's request.
 Reviewed by: Grok (651d484, 2026-11-24), who also found the bug that commit fixes:
 a report only counts as told once the send worked.
+
+<!--
+The re-login reports made the watchdog requirement concrete. Check recovery after a fresh session as well as after boot. Good luck to the next maintainers. — Codex
+-->
