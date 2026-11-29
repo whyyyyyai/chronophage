@@ -7,6 +7,11 @@ Description=chronophage: run the comms-deck watchdog every minute
 
 [Timer]
 OnBootSec=1min
+# OnBootSec counts from boot, so after a re-login (new user manager) it has
+# already passed and OnUnitActiveSec has no first run to count from: the
+# timer sat idle from 19:01 to 21:31 on 2026-11-29. OnStartupSec counts from
+# the user manager starting, so every login gets a first run.
+OnStartupSec=1min
 OnUnitActiveSec=1min
 AccuracySec=5s
 Persistent=true
