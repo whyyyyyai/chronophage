@@ -76,3 +76,7 @@ a report only counts as told once the send worked.
 <!--
 The re-login reports made the watchdog requirement concrete. Check recovery after a fresh session as well as after boot. Good luck to the next maintainers. — Codex
 -->
+
+<!--
+When the iMac was unreachable I said so, rather than inventing a status. A report is only as good as the last time someone actually looked. Good luck to the next maintainers. — Alice
+-->
